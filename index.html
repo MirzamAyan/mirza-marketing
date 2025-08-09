@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mirza Marketing | Guildford Tradesmen Lead Generation</title>
+  <meta name="description" content="We help Guildford painters & decorators get 5+ new jobs every month — guaranteed." />
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --accent: #0f4c81; /* deep blue */
+      --bg-light: #f8f9fa;
+      --text-dark: #222;
+      --max-width: 1100px;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      line-height: 1.6;
+      color: var(--text-dark);
+    }
+    header, section { padding: 60px 20px; }
+    h1, h2, h3 { font-family: 'Montserrat', sans-serif; }
+    h1 { font-size: 2.2rem; }
+    h2 { font-size: 1.8rem; margin-bottom: 20px; }
+    p { margin-bottom: 20px; }
+    a.button, button {
+      background: var(--accent);
+      color: white;
+      padding: 12px 25px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s ease;
+      display: inline-block;
+    }
+    a.button:hover, button:hover { background: #0c3b63; }
+    .container {
+      max-width: var(--max-width);
+      margin: auto;
+    }
+    /* Hero */
+    .hero {
+      background: url('your-image.jpg') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 120px 20px;
+      position: relative;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.5);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 800px;
+      margin: auto;
+    }
+    /* Split section */
+    .split {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .split > div {
+      flex: 1 1 300px;
+    }
+    /* Cards */
+    .card {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      padding: 20px;
+      text-align: center;
+    }
+    /* Testimonials */
+    .testimonial {
+      font-style: italic;
+      background: var(--bg-light);
+      padding: 20px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+    /* Footer */
+    footer {
+      background: var(--text-dark);
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    /* Animations */
+    [data-animate] {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    [data-animate].visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    @media (max-width: 768px) {
+      h1 { font-size: 1.8rem; }
+      h2 { font-size: 1.4rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content" data-animate>
+      <h1>Get 5+ New Painting & Decorating Jobs Every Month in Guildford — Guaranteed</h1>
+      <p>We help Guildford painters & decorators book more jobs without Bark, Checkatrade, or chasing dead leads.</p>
+      <a href="#contact" class="button">Get Your Free Lead Plan →</a>
+    </div>
+  </section>
+
+  <!-- Problem Section -->
+  <section>
+    <div class="container split" data-animate>
+      <div>
+        <h2>Guildford Homeowners Are Looking for You — But They Can’t Find You</h2>
+        <p>People are moving to Guildford, homes are being renovated daily.</p>
+        <p>Your competitors are showing up first on Google and Facebook.</p>
+        <p>Low reviews and weak websites are costing you thousands in lost jobs.</p>
+      </div>
+      <div>
+        <img src="low-reviews.jpg" alt="Low reviews" style="width:100%;border-radius:8px;margin-bottom:20px;">
+        <img src="fully-booked.jpg" alt="Fully booked" style="width:100%;border-radius:8px;">
+      </div>
+    </div>
+  </section>
+
+  <!-- Solution -->
+  <section style="background:var(--bg-light);">
+    <div class="container" data-animate>
+      <h2>We Bring You Qualified Leads Ready to Book — Not Just Clicks</h2>
+      <p>We run targeted local ads and create a simple online system so Guildford homeowners call you first.</p>
+      <p>You focus on the jobs — we focus on filling your calendar.</p>
+      <div class="split" style="margin-top:30px;">
+        <div class="card">Discovery Call → We learn your services & target areas.</div>
+        <div class="card">Lead Machine Setup → Ads + landing page + review boost.</div>
+        <div class="card">Leads Delivered → Phone rings with real Guildford homeowners.</div>
+      </div>
+      <div style="text-align:center;margin-top:20px;">
+        <a href="#contact" class="button">Book a Call</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Local Authority -->
+  <section>
+    <div class="container split" data-animate>
+      <div>
+        <h2>Why Guildford is Perfect for Your Business Growth</h2>
+        <p>30+ decorating companies, most with under 40 reviews.</p>
+        <p>High-income homeowners ready to invest in quality work.</p>
+        <p>Close to London, meaning steady demand from movers & renovators.</p>
+      </div>
+      <div>
+        <img src="guildford-map.jpg" alt="Map of Guildford" style="width:100%;border-radius:8px;">
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section style="background:var(--bg-light);">
+    <div class="container" data-animate>
+      <h2>What Local Businesses Say</h2>
+      <div class="testimonial">“Before Mirza Marketing, we got maybe 1-2 calls a month. Now, I’m booking 6+ new Guildford jobs every month and hiring more staff.” – James D., Painter</div>
+      <div class="testimonial">“Steady leads every week. It’s transformed my business.” – Sarah L., Decorator</div>
+      <div class="testimonial">“No more wasting money on dead leads. Every call is worth taking.” – Mark T., Painter</div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section>
+    <div class="container" data-animate>
+      <h2>Simple Pricing — Only Pay for Results</h2>
+      <p>No contracts, no retainers.</p>
+      <p>Just a fixed <strong>£700</strong> fee — and we guarantee 5+ qualified Guildford leads, or we work for free until we do.</p>
+      <div class="card" style="margin:auto;max-width:300px;">
+        <h3 style="font-size:2rem;">£700</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" style="background:var(--bg-light);">
+    <div class="container" data-animate>
+      <h2>Let’s Fill Your Job Calendar This Month</h2>
+      <p>You could keep hoping referrals come in… or you could have a steady stream of Guildford homeowners ready to hire you.</p>
+      <form action="https://formspree.io/f/xeozvqzj" method="POST" style="max-width:500px;margin:auto;">
+        <input type="text" name="name" placeholder="Your Name" required style="width:100%;padding:10px;margin-bottom:10px;">
+        <input type="email" name="_replyto" placeholder="Your Email" required style="width:100%;padding:10px;margin-bottom:10px;">
+        <textarea name="message" placeholder="Tell us about your business" required style="width:100%;padding:10px;margin-bottom:10px;"></textarea>
+        <button type="submit">Get Your Free Guildford Lead Plan</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Mirza Marketing — Local Lead Generation for Guildford Tradesmen</p>
+    <p>Email: <a href="mailto:mirzamayankhan@gmail.com" style="color:white;">mirzamayankhan@gmail.com</a> | Phone: +92 3327978284</p>
+    <p><a href="#" style="color:white;">Privacy Policy</a></p>
+  </footer>
+
+  <script>
+    // Scroll animation
+    const animEls = document.querySelectorAll('[data-animate]');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    animEls.forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
